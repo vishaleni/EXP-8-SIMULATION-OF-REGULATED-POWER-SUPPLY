@@ -11,7 +11,7 @@ Components Required
 •	Zener diode 
 •	Series resistor 
 •	Load resistor 
-________________________________________
+
 Procedure
 1.	Double-click on the LTspice icon and open a new schematic window. 
 2.	Pick and place the required components from the library and draw the transformer circuit using AC source, L1L_1, L2L_2 and coupling. 
@@ -30,8 +30,7 @@ Procedure
 •	Filter output 
 •	Regulated output 
 •	Load voltage 
-________________________________________
-Observation
+<img width="770" height="732" alt="image" src="https://github.com/user-attachments/assets/5f00b456-2276-4c6e-b716-68ab603db815" />
 
 
 
